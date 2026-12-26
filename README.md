@@ -10,17 +10,17 @@
 
 ---
 
-## 🎓 Course Information
+## 01. 🎓 Course Information
 
 | Detail | Information |
-|---|---|
+|:---|:---|
 | Course Name | Technical English |
 | Course Code | UBA2901 |
 | Repository Type | Academic Coursework |
 | Academic Programme | B.Tech – Artificial Intelligence and Machine Learning |
 | Academic Year | 2026–2027 |
 
-## 📖 About This Repository
+## 02. 📖 About This Repository
 
 Welcome to my Technical English academic repository.
 
@@ -28,7 +28,7 @@ This repository documents my learning journey throughout the course, including a
 
 The primary purpose is to strengthen communication skills, technical writing abilities and professional English proficiency.
 
-## 🎯 Learning Objectives
+## 03. 🎯 Learning Objectives
 
 - Improve written and verbal communication.
 - Develop professional and technical writing skills.
@@ -37,7 +37,7 @@ The primary purpose is to strengthen communication skills, technical writing abi
 - Develop effective listening and reading skills.
 - Improve professional communication for academic and workplace environments.
 
-## 📂 Repository Structure
+## 04. 📂 Repository Structure
 
 ```text
 Technical-English/
@@ -53,19 +53,19 @@ Technical-English/
 └── Additional-Resources/
 ```
 
-## 📚 Academic Activities
+## 05. 📚 Academic Activities
 
 This section will be updated as coursework progresses.
 
 | S.No | Activity | Status |
-|---|---|---|
+|:---:|:---|:---:|
 | 01 | Assignments | In Progress |
 | 02 | Session-wise Activities | In Progress |
 | 03 | Writing Exercises | In Progress |
 | 04 | Presentations | In Progress |
 | 05 | Additional Tasks | In Progress |
 
-## 🛠️ Skills Developed
+## 06. 🛠️ Skills Developed
 
 - Technical Communication
 - Professional Writing
@@ -75,18 +75,16 @@ This section will be updated as coursework progresses.
 - Vocabulary Development
 - Grammar and Sentence Construction
 
-## 📈 Learning Progress
+## 07. 📈 Learning Progress
 
 This repository will be regularly updated with newly completed assignments, classroom activities and learning materials throughout the semester.
 
-## 👨‍🎓 About the Author
+## 08. 👨‍🎓 About the Author
 
 B.Tech Artificial Intelligence and Machine Learning student interested in technology, continuous learning and professional development.
 
 ---
 
-<p align="center">
-  <b>Learning • Practising • Improving</b>
-  <br>
-  Academic Portfolio | Technical English
-</p>
+### Learning • Practising • Improving
+
+*Academic Portfolio | Technical English*
