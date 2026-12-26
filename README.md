@@ -48,8 +48,6 @@ Technical-English/
 │
 ├── Session-Wise-Activities/
 │
-├── Presentations/
-│
 ├── Writing-Exercises/
 │
 └── Additional-Resources/
